@@ -17,21 +17,7 @@ El programa comprova que la posició sigui vàlida i que la casella estigui lliu
 
 ## Esquema del disseny descendent
 
-```text
-NIVELL 1
-main()
-│
-├── NIVELL 2: jugarPartida(tauler, marcador)
-│   ├── NIVELL 3: inicialitzarTauler(tauler)
-│   ├── NIVELL 3: dibuixarTauler(tauler)
-│   ├── NIVELL 3: demanarJugada(tauler, fila, columna)
-│   ├── NIVELL 3: posarFitxa(tauler, fila, columna, jugador)
-│   ├── NIVELL 3: comprovarGuanyador(tauler, jugador)
-│   ├── NIVELL 3: comprovarEmpat(tauler)
-│   └── NIVELL 3: canviarTorn(jugador)
-│
-└── NIVELL 2: mostrarMarcador(marcador)
-```
+![Esquema del disseny descendent del tres en ratlla](esquema-disseny.svg)
 
 ## Repartiment de tasques
 
