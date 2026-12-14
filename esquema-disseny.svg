@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850">
+<defs><style>
+.t{font:700 30px Arial,sans-serif;fill:#17365d}.h{font:700 23px Arial,sans-serif;fill:#1d2939}.b{font:18px Arial,sans-serif;fill:#263445}.s{font:16px Arial,sans-serif;fill:#475467}.line{stroke:#64748b;stroke-width:3;fill:none}.box{stroke-width:2.5}
+</style><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker></defs>
+<rect width="1400" height="850" fill="#fff"/>
+<rect x="30" y="25" width="1340" height="75" rx="18" fill="#dcecff" stroke="#315d91" stroke-width="3"/>
+<text x="700" y="72" text-anchor="middle" class="t">DISSENY DESCENDENT — 3 EN RATLLA</text>
+<text x="40" y="158" class="s">NIVELL 1</text>
+<rect x="520" y="125" width="360" height="95" rx="18" fill="#f8f1df" stroke="#887a5b" class="box"/>
+<text x="700" y="165" text-anchor="middle" class="h">main()</text><text x="700" y="194" text-anchor="middle" class="s">Mostra el menú i coordina el joc</text>
+<path d="M700 220 V270 H390 V320 M700 270 H1040 V320" class="line" marker-end="url(#a)"/>
+<text x="40" y="305" class="s">NIVELL 2</text>
+<rect x="70" y="320" width="640" height="150" rx="18" fill="#eaf3e4" stroke="#72936b" class="box"/>
+<text x="390" y="360" text-anchor="middle" class="h">jugarPartida(tauler, marcador)</text>
+<text x="100" y="400" class="b">• Inicialitza el tauler i comença amb X.</text>
+<text x="100" y="432" class="b">• Gestiona les jugades, els torns i el final de partida.</text>
+<text x="100" y="458" class="s">Es repeteix fins que hi ha un guanyador o un empat.</text>
+<rect x="790" y="320" width="540" height="150" rx="18" fill="#f0eafa" stroke="#8d79aa" class="box"/>
+<text x="1060" y="360" text-anchor="middle" class="h">mostrarMarcador(marcador)</text>
+<text x="835" y="405" class="b">• Mostra les victòries de X i O.</text>
+<text x="835" y="438" class="b">• Mostra el nombre d'empats.</text>
+<path d="M390 470 V520 H390 V555 M390 520 H700 V555" class="line" marker-end="url(#a)"/>
+<path d="M1060 470 V555" class="line" marker-end="url(#a)"/>
+<text x="40" y="550" class="s">NIVELL 3</text>
+<rect x="45" y="555" width="420" height="225" rx="18" fill="#e5f4ec" stroke="#6da88a" class="box"/>
+<text x="255" y="592" text-anchor="middle" class="h">Gestió del tauler</text>
+<text x="255" y="621" text-anchor="middle" class="s">Àlex Ocaña · alumne1.h / alumne1.cpp</text>
+<text x="75" y="665" class="b">• inicialitzarTauler(tauler)</text>
+<text x="75" y="697" class="b">• dibuixarTauler(tauler)</text>
+<text x="75" y="729" class="b">• posicioLliure(tauler, fila, columna)</text>
+<text x="75" y="761" class="b">• posarFitxa(tauler, fila, columna, jugador)</text>
+<rect x="490" y="555" width="420" height="225" rx="18" fill="#e8f1fb" stroke="#7297c1" class="box"/>
+<text x="700" y="592" text-anchor="middle" class="h">Jugades i final de partida</text>
+<text x="700" y="621" text-anchor="middle" class="s">Pol Delgado · alumne2.h / alumne2.cpp</text>
+<text x="520" y="665" class="b">• demanarJugada(tauler, fila, columna)</text>
+<text x="520" y="697" class="b">• comprovarGuanyador(tauler, jugador)</text>
+<text x="520" y="729" class="b">• comprovarEmpat(tauler)</text>
+<text x="520" y="761" class="b">• canviarTorn(jugador)</text>
+<rect x="935" y="555" width="420" height="225" rx="18" fill="#f1ebfa" stroke="#9a83b9" class="box"/>
+<text x="1145" y="592" text-anchor="middle" class="h">Programa principal</text>
+<text x="1145" y="621" text-anchor="middle" class="s">main.cpp</text>
+<text x="970" y="665" class="b">• main(): menú i opcions</text>
+<text x="970" y="697" class="b">• jugarPartida(tauler, marcador)</text>
+<text x="970" y="729" class="b">• mostrarMarcador(marcador)</text>
+<rect x="45" y="800" width="1310" height="40" rx="12" fill="#f5f7fa" stroke="#8a98a8" stroke-width="2"/>
+<text x="700" y="827" text-anchor="middle" class="s">Dades compartides: tauler[3][3] · jugador ('X' o 'O') · fila i columna · marcador (victòries de X, victòries de O i empats)</text>
+</svg>
